@@ -65,7 +65,6 @@ DELETE
 
 
 
-
 ## /v1/client
 
 GET
@@ -187,6 +186,7 @@ DELETE
 
 
 SECRET
+
 	GenerateSecret 
 
 	Object2JWT	JWT 가져오는 함수
@@ -200,9 +200,10 @@ SECRET
 		str	string
 
 
-/v1/frontend
+## /v1/frontend
 
 GET
+
 	GetLogs
 
 		responseUserLog	'json'
