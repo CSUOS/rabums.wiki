@@ -69,13 +69,16 @@ DELETE
 
 GET
 
-	Healthchech용
+* 	Healthchech용
+*       현재 사용 가능한 클라이언트 리스트 및 사용량 정보(구현 필요)
 
 POST
 	
+        클라이언트 세부 개인 정보 가져오는 요청(구현 필요)
+ 
 PUT
 
-	ClientUpdate
+	ClientUpdate (테스트 필요)
 
 		RequestClientUpdate	'json'
 
@@ -94,6 +97,7 @@ PUT
 			Valid		bool
 DELETE
 
+           클라이언트 삭제하는 요청(구현 필요)
 
 
 
@@ -215,13 +219,15 @@ GET
 
 	GetUserID		context에서 userId 가져옴
 
+        GetLogoutHandler
+
 POST
 
 	LoginHandler
 
 		requestLogin	'json'
-			UserID 		string
-			UserPW		string
+			UserID 		string       'required'
+			UserPW		string       'required'
 
 		responseLogin	'json'
 			UserID		string
@@ -229,7 +235,6 @@ POST
 			UserNumber	int32
 			UserEmail	string
 
-	LogoutHandler
 
 PUT
 
